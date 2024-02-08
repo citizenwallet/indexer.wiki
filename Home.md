@@ -4,6 +4,8 @@ Welcome to the indexer wiki!
 
 Keeping track of useful SQL queries to get some data out of the indexer.
 
+Note: table name is `t_transfers_:chainId_:tokenAddress`.
+
 ### Active accounts
 Number of distinct accounts that made transactions (outside of minting and topping up)
 
